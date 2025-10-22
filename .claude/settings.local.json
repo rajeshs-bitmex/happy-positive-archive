@@ -3,7 +3,11 @@
     "allow": [
       "Bash(git:*)",
       "Bash(gh:*)",
-      "WebFetch"
+      "WebFetch",
+      "Bash(brew install:*)",
+      "Bash(mvn clean:*)",
+      "Bash(./gradlew:*)",
+      "Bash(gradle wrapper)"
     ],
     "deny": [],
     "ask": []
